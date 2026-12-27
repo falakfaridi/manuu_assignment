@@ -1,0 +1,12 @@
+a = input("Enter a number:")
+b = input("Enter a number:")
+a = int(a)
+b = int(b)
+
+print(f'The value of {a} + {b} is: {a+b}')
+print(f'The value of {a} - {b} is: {a-b}')
+print(f'The value of {a} * {b} is: {a*b}')
+print(f'The value of {a} / {b} is: {a/b}')
+print(f'The value of {a} //{b} is: {a//b}')
+print(f'The value of {a} % {b} is: {a%b}')
+print(f'The value of {a} **{b} is: {a**b}')
